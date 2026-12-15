@@ -1,0 +1,23 @@
+StarRumble — Design & Development Process
+
+StarRumble is an original, single-file arcade space shooter built for desktop browsers and Microsoft Edge on Xbox, featuring keyboard and dual Xbox controller support, local 2-player co-op and versus modes, procedural audio and music, offscreen-rendered sprites, and local achievements and leaderboards.
+Tooling & Constraints
+
+The entire project was designed, built, tested, and shipped using only two applications: Perplexity and Firefox. Rather than relying on a traditional game engine, external asset pipeline, or multi-file build system, the project was intentionally scoped to a single, zero-dependency index.html file so it could be tested immediately in the browser and deployed directly to GitHub Pages.
+Iterative Voice-Driven Workflow
+
+Development followed a rapid, human-in-the-loop playtesting cycle:
+
+    Baseline Generation: Established a playable single-file prototype with core movement, shooting, and controller input.
+
+    Live Playtesting: Loaded index.html directly in Firefox to evaluate game feel, visual clarity, enemy behavior, UI responsiveness, and audio balance.
+
+    Voice-to-Text Direction: Used voice-to-text prompts in Perplexity to describe bugs, visual critiques, and new feature ideas—such as distinct enemy roles (strafing UFOs, perimeter-orbiting Brains-in-Jars, chasing Fighters), zone-driven level progression, procedural background music, type-specific physics debris, and mouse-clickable menus with volume sliders.
+
+    Full-File Iteration: Fed the latest index.html back into Perplexity with targeted revision requests, regenerating a clean, self-contained build each pass and immediately re-testing in Firefox until the game reached its final polish.
+
+    Deployment: Published the final index.html to GitHub Pages for instant play across PC, mobile, and Xbox Edge.
+
+AI Collaboration Summary
+
+This project was developed through an AI-assisted workflow using Perplexity. All creative direction, playtesting, gameplay tuning, and feature decisions were driven by the creator via voice-to-text feedback, while Perplexity handled code generation, refactoring, procedural audio/sprite implementation, and drafting this process summary.
